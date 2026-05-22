@@ -5,7 +5,7 @@ import json
 import tkinter as tk
 from tkinter import ttk, messagebox
 import requests
-# Per compilare eseguibile dai questoPyInstaller --clean --noconsole --onefile --collect-all matplotlib Calcolatore_Provini_Trazione_Grafico.py comando in terminal python:
+# Per compilare eseguibile da questo comando in terminale: PyInstaller --clean --noconsole --onefile --collect-all matplotlib Calcolatore_Provini_Trazione_Grafico.py
 #  
  
 # Importiamo i componenti di Matplotlib per l'integrazione con Tkinter
