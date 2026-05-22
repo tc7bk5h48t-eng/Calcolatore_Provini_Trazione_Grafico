@@ -1,0 +1,14 @@
+{
+  "acciaio_s235": {"nome": "Acciaio S235", "snervamento_mpa": 235, "rottura_mpa": 360},
+  "acciaio_s400": {"nome": "Acciaio S400", "snervamento_mpa": 355, "rottura_mpa": 470},
+  "acciaio_s500": {"nome": "Acciaio S500", "snervamento_mpa": 500, "rottura_mpa": 550},
+  "acciaio_s300": {"nome": "Acciaio S300", "snervamento_mpa": 300, "rottura_mpa": 430},
+  "acciaio_s700": {"nome": "Acciaio S700", "snervamento_mpa": 700, "rottura_mpa": 750},
+  "acciaio_s960": {"nome": "Acciaio S960", "snervamento_mpa": 960, "rottura_mpa": 1050},
+  "alluminio_6061": {"nome": "Alluminio 6061-T6", "snervamento_mpa": 276, "rottura_mpa": 310},
+  "alluminio_7075": {"nome": "Alluminio 7075-T6", "snervamento_mpa": 503, "rottura_mpa": 572},
+  "alluminio_2024": {"nome": "Alluminio 2024-T3", "snervamento_mpa": 345, "rottura_mpa": 470},
+  "titanio_grade2": {"nome": "Titanio Grado 2", "snervamento_mpa": 275, "rottura_mpa": 345},
+  "titanio_grade5": {"nome": "Titanio Grado 5", "snervamento_mpa": 880, "rottura_mpa": 950},
+  "titanio_grade9": {"nome": "Titanio Grado 9", "snervamento_mpa": 830, "rottura_mpa": 900}
+}
